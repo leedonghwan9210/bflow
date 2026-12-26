@@ -1,0 +1,42 @@
+.list {
+  border-top: 1px solid var(--color-line);
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 72px 1fr auto;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--color-line);
+  font-size: 14px;
+}
+
+.label,
+.state {
+  color: var(--color-muted);
+}
+
+/* 충족한 조건은 형광펜으로 칠한 것처럼 표시합니다. */
+.item[data-state='met'] .text {
+  padding: 1px 4px;
+  margin-left: -4px;
+  background: var(--color-highlight);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  font-weight: 600;
+}
+
+.item[data-state='met'] .state {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.item[data-state='unmet'] .state {
+  color: var(--color-danger);
+  font-weight: 700;
+}
+
+.empty {
+  color: var(--color-muted);
+  font-size: 14px;
+}

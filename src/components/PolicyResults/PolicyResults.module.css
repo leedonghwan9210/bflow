@@ -1,0 +1,41 @@
+.results {
+  display: grid;
+  gap: 32px;
+}
+
+.heading {
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+summary.heading {
+  cursor: pointer;
+}
+
+.count {
+  color: var(--color-muted);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.cards {
+  display: grid;
+  gap: 12px;
+}
+
+.empty {
+  padding: 48px 20px;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.empty button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: 1px solid var(--color-ink);
+  border-radius: 8px;
+  background: none;
+  font-weight: 600;
+}

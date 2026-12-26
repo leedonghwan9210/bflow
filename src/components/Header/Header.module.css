@@ -1,0 +1,48 @@
+.header {
+  background: var(--color-ink);
+  color: #fff;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.brand {
+  font-size: 18px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+}
+
+.tab {
+  padding: 16px 12px 13px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  color: #c3cad8;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tab:hover {
+  color: #fff;
+}
+
+.tab[aria-current] {
+  border-bottom-color: var(--color-highlight);
+  color: #fff;
+}
+
+.tab:focus-visible {
+  outline-color: var(--color-highlight);
+  outline-offset: -3px;
+}
